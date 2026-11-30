@@ -72,7 +72,7 @@ You can also use the Live Server extension in Visual Studio Code.
 
 ## 📅 Booking Details!
 
-The booking form can collect:
+!The booking form can collect:
 
 - Customer Name
 - Phone Number
