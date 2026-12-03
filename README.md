@@ -82,7 +82,7 @@ You can also use the Live Server extension in Visual Studio Code.
 - Decoration Package
 - Additional Requirements
 
-## 🖼️ Screenshots
+## 🖼️ Screenshots!
 
 Add your project screenshots here:
 
