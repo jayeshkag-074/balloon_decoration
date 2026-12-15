@@ -8,7 +8,7 @@
 !## ✨ Features!
 
 ### 🎉 Decoration Services!!
-- Birthday Decorations!
+!- Birthday Decorations!
 - Anniversary Decorations
 - Baby Shower Decorations
 - Wedding and Engagement Decorations
