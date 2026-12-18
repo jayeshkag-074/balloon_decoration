@@ -16,7 +16,7 @@
 - Room Decorations
 - Custom Event Decorations
 
-### 👤 Customer Features!
+### 👤 Customer Features!!
 - Browse decoration designs and themes
 - View decoration packages
 - Check package details and pricing
