@@ -12,7 +12,7 @@
 - Anniversary Decorations
 - Baby Shower Decorations
 - Wedding and Engagement Decorations
-- Balloon Arches and Backdrops
+- Balloon Arches and Backdrops!
 - Room Decorations
 - Custom Event Decorations
 
