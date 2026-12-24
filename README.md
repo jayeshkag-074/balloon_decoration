@@ -10,7 +10,7 @@
 ### 🎉 Decoration Services!!!!
 !- Birthday Decorations!
 - Anniversary Decorations
-- Baby Shower Decorations
+- Baby Shower Decorations!
 - Wedding and Engagement Decorations
 - Balloon Arches and Backdrops!
 - Room Decorations
